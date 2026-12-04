@@ -9,6 +9,8 @@
 
 [dl_and]: https://play.google.com/store/apps/details?id=com.hade_app
 [dl_win]: https://apps.microsoft.com/detail/9PHV7J7J19Q4?hl=ar-ly&gl=LY
+[yt_chan]: https://www.youtube.com/shorts/Aqs88TQWjEs
+
 [contact]: whatsapp:218928198656?message=السلام عليكم، أريد التواصل معكم بخصوص تطبيق هَدْي
 
 ---
@@ -25,6 +27,7 @@
 ### الأزرار
 - **[تحميل للويندوز][dl_win]**
 - **[تحميل للاندرويد][dl_and]**
+- [شرح التطبيق][yt_chan]
 - [تواصل معنا][contact]
 
 ### نظرة عامة
@@ -72,6 +75,8 @@
 - التطبيق لا يجمع ولا يشارك أي بيانات شخصية مع أي طرف ثالث.
 - حساب المواقيت يتم بالكامل داخل جهازك دون الحاجة لاتصال بالإنترنت.
 
+
+
 -------------------------------------------------------------
 
 <a name="english"></a>
@@ -86,6 +91,7 @@ Your companion for organizing the day between prayers, worship and work with acc
 ### Buttons
 - **[Download Windows][dl_win]**
 - **[Download Android][dl_and]**
+- [App Tutorial][yt_chan]
 - [Contact Us][contact]
 
 ### Overview
@@ -132,3 +138,4 @@ Hade is your comprehensive daily companion for organizing your time and life bet
 #### 9. Privacy First
 - The app does not collect or share any personal data with any third party.
 - Prayer time calculations are done entirely on your device without needing internet connection.
+

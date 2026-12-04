@@ -1,4 +1,4 @@
-import{u as p,a as u,m as x,j as r,C as b,h as f,G as h,I as g,S as w}from"./index-BGIqTKuy.js";import{D as y,a as j,M as N,r as v,b as k,c as P}from"./DynamicButtons-hgxCA3ER.js";import{P as C}from"./PricingSection-xwUX3wrC.js";import{P as L}from"./PlatformBadges--QjrgmjD.js";import{W as D}from"./wrench-BUftQ_e_.js";const S=`# 💰 Pricing Plans\r
+import{u as p,a as u,m as x,j as r,C as b,h as f,G as h,I as g,S as w}from"./index-D0sola-j.js";import{D as y,a as j,M as N,r as v,b as k,c as P}from"./DynamicButtons-Dop8-B0v.js";import{P as C}from"./PricingSection-CmEyop1Y.js";import{P as L}from"./PlatformBadges-DbkEPMHN.js";import{W as D}from"./wrench-Br2Krw-s.js";const S=`# 💰 Pricing Plans\r
 \r
 [English](#english-pricing) | [العربية](#arabic-pricing)\r
 \r
